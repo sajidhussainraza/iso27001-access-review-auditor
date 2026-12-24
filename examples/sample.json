@@ -1,0 +1,44 @@
+{
+  "accounts": [
+    {
+      "username": "a.admin",
+      "privileged": true,
+      "enabled": true,
+      "last_login_days_ago": 120,
+      "manager": "CISO",
+      "review_decision": "pending"
+    },
+    {
+      "username": "s.analyst",
+      "privileged": false,
+      "enabled": true,
+      "last_login_days_ago": 2,
+      "manager": "SOC Lead",
+      "review_decision": "approved"
+    },
+    {
+      "username": "old.contractor",
+      "privileged": false,
+      "enabled": true,
+      "last_login_days_ago": 210,
+      "manager": "",
+      "review_decision": "pending"
+    },
+    {
+      "username": "svc.backup",
+      "privileged": true,
+      "enabled": true,
+      "last_login_days_ago": 1,
+      "manager": "IT",
+      "review_decision": "approved"
+    },
+    {
+      "username": "disabled.admin",
+      "privileged": true,
+      "enabled": false,
+      "last_login_days_ago": 400,
+      "manager": "IT",
+      "review_decision": "approved"
+    }
+  ]
+}
